@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для Самии ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(45deg, #ff0080, #ff80bf, #ff0080);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            font-family: 'Arial', sans-serif;
+            position: relative;
+        }
+
+        .hearts-container {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+
+        .heart {
+            position: absolute;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 24px;
+            animation: float 8s linear infinite;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .message-container {
+            text-align: center;
+            z-index: 10;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            }
+
+            50% {
+                transform: scale(1.05);
+                box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+            }
+        }
+
+        .message {
+            font-size: 3.5rem;
+            color: white;
+            text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.5);
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .message span {
+            display: inline-block;
+            animation: bounce 0.5s ease infinite alternate;
+        }
+
+        .message span:nth-child(2) {
+            animation-delay: 0.1s;
+        }
+
+        .message span:nth-child(3) {
+            animation-delay: 0.2s;
+        }
+
+        .message span:nth-child(4) {
+            animation-delay: 0.3s;
+        }
+
+        .message span:nth-child(5) {
+            animation-delay: 0.4s;
+        }
+
+        .message span:nth-child(6) {
+            animation-delay: 0.5s;
+        }
+
+        .message span:nth-child(7) {
+            animation-delay: 0.6s;
+        }
+
+        .message span:nth-child(8) {
+            animation-delay: 0.7s;
+        }
+
+        .message span:nth-child(9) {
+            animation-delay: 0.8s;
+        }
+
+        .message span:nth-child(10) {
+            animation-delay: 0.9s;
+        }
+
+        .message span:nth-child(11) {
+            animation-delay: 1.0s;
+        }
+
+        .message span:nth-child(12) {
+            animation-delay: 1.1s;
+        }
+
+        .message span:nth-child(13) {
+            animation-delay: 1.2s;
+        }
+
+        .message span:nth-child(14) {
+            animation-delay: 1.3s;
+        }
+
+        .message span:nth-child(15) {
+            animation-delay: 1.4s;
+        }
+
+        .message span:nth-child(16) {
+            animation-delay: 1.5s;
+        }
+
+        .message span:nth-child(17) {
+            animation-delay: 1.6s;
+        }
+
+        .message span:nth-child(18) {
+            animation-delay: 1.7s;
+        }
+
+        .message span:nth-child(19) {
+            animation-delay: 1.8s;
+        }
+
+        @keyframes bounce {
+            from {
+                transform: translateY(0) scale(1);
+                color: white;
+            }
+
+            to {
+                transform: translateY(-20px) scale(1.1);
+                color: #ffebee;
+            }
+        }
+
+        .heart-icon {
+            color: #ff4081;
+            font-size: 4rem;
+            animation: heartbeat 1.5s ease-in-out infinite;
+            display: block;
+            margin: 20px auto;
+        }
+
+        @keyframes heartbeat {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            25% {
+                transform: scale(1.1);
+            }
+
+            50% {
+                transform: scale(1);
+            }
+
+            75% {
+                transform: scale(1.1);
+            }
+        }
+
+        .signature {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 1.5rem;
+            margin-top: 20px;
+            font-style: italic;
+            text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        .sparkles {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: gold;
+            border-radius: 50%;
+            animation: sparkle 1.5s infinite;
+        }
+
+        @keyframes sparkle {
+
+            0%,
+            100% {
+                opacity: 0;
+                transform: scale(0);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .love-text {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-top: 10px;
+            animation: colorChange 3s infinite alternate;
+        }
+
+        @keyframes colorChange {
+            0% {
+                color: #ffebee;
+            }
+
+            25% {
+                color: #fce4ec;
+            }
+
+            50% {
+                color: #f8bbd9;
+            }
+
+            75% {
+                color: #f48fb1;
+            }
+
+            100% {
+                color: #ff80ab;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .message {
+                font-size: 2.5rem;
+            }
+
+            .message-container {
+                padding: 20px;
+                margin: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="hearts-container" id="hearts"></div>
+    <div class="message-container">
+        <div class="message" id="message">
+            <!-- Буквы будут вставлены через JavaScript -->
+        </div>
+        <div class="heart-icon">❤️</div>
+        <div class="signature">от ибы</div>
+        <div class="love-text">Это навсегда ❤️</div>
+    </div>
+
+    <script>
+        // Создаем плавающие сердечки
+        function createHearts() {
+            const heartsContainer = document.getElementById('hearts');
+            const heartCount = 50;
+
+            for (let i = 0; i < heartCount; i++) {
+                const heart = document.createElement('div');
+                heart.className = 'heart';
+                heart.innerHTML = '❤️';
+
+                // Случайная позиция
+                const left = Math.random() * 100;
+                const delay = Math.random() * 8;
+                const duration = 6 + Math.random() * 4;
+                const size = 20 + Math.random() * 30;
+
+                heart.style.left = `${left}%`;
+                heart.style.animationDelay = `${delay}s`;
+                heart.style.animationDuration = `${duration}s`;
+                heart.style.fontSize = `${size}px`;
+
+                // Случайный цвет сердечка
+                const colors = ['#ff4081', '#ff80ab', '#f48fb1', '#f8bbd9'];
+                heart.style.color = colors[Math.floor(Math.random() * colors.length)];
+
+                heartsContainer.appendChild(heart);
+            }
+        }
+
+        // Создаем мерцающие звездочки
+        function createSparkles() {
+            const container = document.body;
+            const sparkleCount = 30;
+
+            for (let i = 0; i < sparkleCount; i++) {
+                const sparkle = document.createElement('div');
+                sparkle.className = 'sparkles';
+
+                const left = Math.random() * 100;
+                const top = Math.random() * 100;
+                const delay = Math.random() * 2;
+                const duration = 1 + Math.random() * 1;
+                const size = 3 + Math.random() * 7;
+
+                sparkle.style.left = `${left}%`;
+                sparkle.style.top = `${top}%`;
+                sparkle.style.animationDelay = `${delay}s`;
+                sparkle.style.animationDuration = `${duration}s`;
+                sparkle.style.width = `${size}px`;
+                sparkle.style.height = `${size}px`;
+
+                container.appendChild(sparkle);
+            }
+        }
+
+        // Отображаем текст по буквам с анимацией
+        function displayText() {
+            const message = "самия я тебя люблю";
+            const messageElement = document.getElementById('message');
+
+            // Очищаем элемент
+            messageElement.innerHTML = '';
+
+            // Создаем span для каждой буквы
+            for (let i = 0; i < message.length; i++) {
+                const span = document.createElement('span');
+                span.textContent = message[i] === ' ' ? '\u00A0' : message[i];
+                messageElement.appendChild(span);
+            }
+        }
+
+        // Добавляем эффект клика для создания сердечек
+        document.addEventListener('click', function (e) {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.innerHTML = '❤️';
+            heart.style.left = `${e.clientX}px`;
+            heart.style.top = `${e.clientY}px`;
+            heart.style.animationDuration = '3s';
+            heart.style.color = '#ff4081';
+            heart.style.fontSize = '30px';
+            heart.style.position = 'fixed';
+
+            document.body.appendChild(heart);
+
+            // Удаляем сердечко после анимации
+            setTimeout(() => {
+                heart.remove();
+            }, 3000);
+        });
+
+        // Инициализируем все при загрузке страницы
+        window.onload = function () {
+            createHearts();
+            createSparkles();
+            displayText();
+
+            // Добавляем случайные сердечки каждые несколько секунд
+            setInterval(() => {
+                const hearts = document.querySelectorAll('.heart');
+                if (hearts.length < 100) {
+                    createHearts();
+                }
+            }, 5000);
+        };
+
+        // Добавляем эффект параллакса при движении мыши
+        document.addEventListener('mousemove', function (e) {
+            const messageContainer = document.querySelector('.message-container');
+            const xAxis = (window.innerWidth / 2 - e.pageX) / 25;
+            const yAxis = (window.innerHeight / 2 - e.pageY) / 25;
+
+            messageContainer.style.transform = `perspective(1000px) rotateY(${xAxis}deg) rotateX(${yAxis}deg)`;
+        });
+    </script>
+</body>
+
+</html>
